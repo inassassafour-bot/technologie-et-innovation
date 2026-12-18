@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        body{
+            margin:10px;
+            padding:10px;
+        }
+        
+        #conteneur{
+            width:90%;
+            min-height:280px;
+            height: auto;
+            border:2px solid darkslategrey;
+            background-color: lightblue;
+            margin-inline:20px;
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+        #tetre{
+            font-family:monotype corsica ;
+            font-style:italique;
+            color:rgb(14, 14, 46);
+            text-align: center;
+        }
+        .heare{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap:10px;
+            padding:10px;    
+        }
+        .carte {
+            width: 30%;
+            min-height: 130px;
+            border-radius: 12px;
+            text-align: center;
+            box-sizing: border-box;
+            transition: 1.3s;
+        }
+
+        .beb{
+            text-align: center;
+            background-color:rgb(216, 157, 8) ;
+        }
+        .beb h3{
+            font-family:cursive ;
+            font-style: normal;
+        }
+        .beb p{
+            font-family: Georgia;
+            font-size: 16px;
+        }
+        .cee{
+            text-align: center;
+            background-color:rgba(127, 255, 212, 0.95) ;
+        }
+        .cee h3{
+            font-family:cursive ;
+            font-style: normal;
+        }
+        .cee p{
+            font-family: Georgia;
+            font-size: 16px;
+        }
+        .sinior{
+            text-align: center;
+            background-color:rgb(176, 155, 195);
+        }
+        .sinior h3{
+            font-family:cursive ;
+            font-style: normal;
+        }
+        .sinior p{
+            font-family: Georgia;
+            font-size: 16px;
+        }
+        .carte:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 7px 0 #7c8394;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="conteneur">
+        <h1 id="tetre">choisir une activite</h1>
+        <div class="heare">
+            <div class="carte beb">
+                <h3>photos</h3>
+                <p>portrait</p>
+            </div>
+            <div class="carte cee">
+                <h3>dessin</h3>
+                <p>croquis</p>
+            </div>
+            <div class="carte sinior">
+                <h3>code</h3>
+                <p>mini-site</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
