@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+           <style type="text/css">
+        #box{
+            background-color: rgba(238, 241, 247, 0.87);
+            height: 950px;
+            width: 900px;
+            margin-inline: auto;
+        }
+        header{
+            background:linear-gradient(to right,rgb(4, 4, 109),rgba(32, 32, 172, 0.815));
+            padding: 5px;
+            color:white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        span{
+            font-size: 18px;
+            font-family: Georgia;
+        }
+        #set{
+            height: 60px;
+            width: 60px;
+            border-radius: 50%;
+            background:conic-gradient(from 75deg at 50% 50%,yellow,orange,red,violet,purple, blue,green,rgb(87, 185, 164)) ;
+            margin-left:10px;
+        }
+        ul{
+            flex-direction: row;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(1, 1, 77);
+            margin: 0;
+            padding:15px;
+        }
+        il{
+            color:aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        main{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap:15px;
+            padding: 10px;
+        }
+        #g{
+            background:radial-gradient(circle at 50% 40%, purple,violet,rgb(253, 212, 135) );
+            width: 420px;
+            height: 150px;
+            margin:0px;
+            border-radius: 15px;
+            position:relative;
+        }
+        #vet{
+            position: absolute;
+            color:aliceblue;
+            background-color: black;
+            margin:5px;
+            top:8px;
+            right:6px;
+            border-radius: 10px;
+            padding: 6px;
+            visibility: hidden;
+        }
+        #g:hover #vet{
+            visibility: visible;
+        }
+        #ves{
+            background:conic-gradient(from 75deg at 50% 50%,yellow,orange,red,violet,purple, blue,green,rgb(87, 185, 164)) ;
+            width: 420px;
+            height: 150px;
+            margin:5px;
+            border-radius: 15px;
+            position:relative;
+        }
+        #ves:hover #vet{
+            visibility: visible;
+        }
+        #u{
+            background-color: azure;
+            padding: 12px;
+        }
+        #u h2{
+            margin: 0;
+            padding: 0;
+        }
+        .lore{
+            display: flex;
+            flex-direction: row;
+            gap:10px;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0;
+        }
+        #f{
+            background: radial-gradient(circle at 50% 40%, purple,violet,rgb(253, 212, 135) );
+            width: 60px;
+            height: 40px;
+        }
+        #red{
+            color: #64748b;
+            font-size: 14px;
+            margin: 8px 12px;
+        }
+
+        footer {
+            background-color: rgb(20, 37, 68);
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        #box2{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 15px;
+            margin: 15px 10px;
+
+        }
+
+        .get, .gete {
+            background-color: white;
+            width: 50%;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .get h4, .gete h4 {
+            color: #26364d;
+            font-family: Arial;
+            font-size: 17px;
+            margin: 0 0 10px;
+        }
+
+        .get p, .gete p {
+            color: #64748b;
+            font-family: Arial;
+            font-size: 14px;
+            margin: 8px 0 0;
+        }
+        .get audio {
+            width: 100%;
+            height: 54px;
+            padding-top: 90px;       
+            background: #243b64;
+            border-radius: 10px;
+        }
+
+        .get audio::-webkit-media-controls-panel {
+            background: #243b64;
+        }
+        .get audio::-webkit-media-controls-mute-button,
+        .get audio::-webkit-media-controls-volume-slider {
+            display: none;
+        }
+
+
+        .get audio::-webkit-media-controls-current-time-display,
+        .get audio::-webkit-media-controls-time-remaining-display {
+            color: white;
+        }
+        .get audio::-webkit-media-controls-time-remaining-display {
+            display: none;
+        }
+
+        .get audio::-webkit-media-controls-play-button {
+            filter: invert(1);
+        }
+
+
+
+        .gete audio {
+            width: 100%;
+            height: 42px;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <header>
+            <div class="box1">
+                <h1>Tech horizon</h1>
+                <span>Le magazine du numerique et de la creativite web</span>
+            </div>
+            <div id="set"></div>
+        </header>
+        <ul>
+            <il>Accueil</il>
+            <il>Articles</il>
+            <il>Multimedia</il>
+            <il>contact</il>
+        </ul>
+        <h1 id="b">A la une</h1>
+        <main>
+            <article>
+                <div id="g">
+                    <p id="vet">desingn css</p>
+                </div>
+                <p id="red">illusration: couleur et lumiere</p>
+                <div id="u">
+                    <h2>creer des interfaces modernes</h2>
+                    <div class="lore">
+                        <div id="f"></div>
+                        <p>le css3 transforme une page web en experience visuelle. decouvrire les degage de couleur et les effets d arriere-plan.</p>
+                    </div>
+
+                </div>
+            </article>
+            <article>
+                <div id="ves">
+                    <p id="vet">developpement</p>
+                </div>
+                <p id="red">illusration:cercle chromatique</p>
+                <div id="u">
+                    <h2>organiser une page html5</h2>
+                    <p>le css3 transforme une page web en experience visuelle. decouvrire les degage de couleur et les effets d arriere-plan.</p>   
+                </div>
+            </article>            
+        </main>
+        <h2 id="ben">Espace multimedia</h2>
+        <div id="box2">
+            <article class="get">
+                <h4>Tutoriel video</h4>
+                <audio src="podcast.mp3" controls autoplay loop></audio>
+                <p>Introduction aux degrades CSS3</p>
+            </article>
+            <article class="gete">
+                <h4>Podcast numerique</h4>
+                <p>Les nouveautes du developpement web</p>
+                <audio src="podcast.mp3" controls autoplay loop></audio>
+                <p>Episode :les bases du design web</p>
+            </article>
+        </div>
+        <footer>
+            <span>© Tech Horizon</span>
+            <span>contact@tech-horizon.example</span>
+        </footer>
+    </div>
+</body>
+</html>
