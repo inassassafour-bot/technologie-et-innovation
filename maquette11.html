@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" integrity="sha384-Bk5cbLkZQ5raZ0+H2/+VbfYx3WpvxvQK4zqXZr7sYODuaX7bKXoSOnipQxkaS8sv" crossorigin="anonymous">
+
+    <style>
+        #box{
+            height: 900px;
+            width:1100px;
+            background-color: rgb(240, 235, 227);
+            margin:35px auto;
+            padding:10px;
+            border-radius: 15px;
+        }
+        header{
+            display:flex;
+            flex-direction:row;
+            justify-content: space-between;
+            padding:10px 15px 20px;
+        }
+        header i{
+            color:rgb(247, 225, 116);
+            font-size: 35px;
+        }
+        nav{
+            gap:20px;
+            display: flex;
+            align-items: center;
+        }
+        nav a{
+            text-decoration: none;
+            color:rgb(42, 41, 41);
+        }
+        nav button{
+            background-color: rgb(50, 95, 38);
+            padding:8px;
+            border-radius: 10px;
+            color:azure;
+            font-style: italic;
+        }
+        main {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+
+        #sens {
+            background-image: url(der.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            flex: 2;
+            height: 300px;
+            border-radius: 15px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .v {
+            padding: 10px;
+            color:rgb(11, 70, 51);
+            transition: 0.5s;
+        }
+        .v:hover{
+            background-color: rgb(166, 247, 220);
+            border-radius: 15px;
+        }
+        button{
+            background-color:rgb(126, 173, 157) ;
+            color:azure;
+            padding:10px;
+            border-radius: 15px;
+            border-color: beige;
+        }
+
+        #mens {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .princ {
+            background-color: white;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .princ i {
+            font-size: 30px;
+            color: rgb(30, 150, 140);
+            background-color: rgb(220, 245, 240);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .gh h3 {
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .gh p {
+            font-size: 13px;
+            margin-top: 8px;
+        }
+        .ter{
+            display:flex;
+            flex-direction: row;
+            justify-content:space-between;
+            gap:15px;
+            margin:15px;
+        }
+        #l{
+            width: 300px;
+            height: 200px;
+            
+        }
+        .cet{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .vet{
+            background-color: aliceblue;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        .dev{
+            background-color: aliceblue;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        .set{
+            background-color: aliceblue;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        #or{
+            font-size: 20px;
+            font-family:Arial;
+            color: rgb(12, 97, 68);
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <header>
+            <i class="bi bi-browser-edge"></i>
+            <nav>
+                <a href="#">Accueil</a>
+                <a href="#">Tours</a>
+                <a href="#">About</a>
+                <button>sign in</button>
+            </nav>
+        </header>
+        <main>
+            <section id="sens">
+                <div class="v">
+                    <h2>Discover your Paradise:Beach Tours & Getaways</h2>
+                    <p>Explore your senadine with beers opring site, inxh the sooncityul beach soisons .</p>
+                    <button>Explore Now</button>
+                </div>
+            </section>
+            <section id="mens">
+                <article class="princ">
+                    <i class="bi bi-brightness-high"></i>
+                    <div class="gh">
+                        <h3>Top Destinations</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </article>
+                <article class="princ">
+                    <i class="bi bi-tsunami"></i>
+                    <div class="gh">
+                        <h3>Various Offers</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </article>
+                <article class="princ">
+                    <i class="bi bi-tree"></i>
+                    <div class="gh">
+                        <h3>Special Offers</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </article>
+            </section>
+        </main>
+        <div class="ter">
+            <div class="vet">
+                    <img id="l" src="der.png" alt="not found">
+                    <h3>Beach Resort</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="cet">
+                        <p id="or">$200</p>
+                        <button>Book trip</button>
+                    </div>
+            </div>
+            <div class="dev">
+                     <img id="l" src="der.png" alt="not found">
+                    <h3>Coral Reef</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="cet">
+                        <p id="or">$400</p>
+                        <button>Book trip</button>
+                    </div>
+            </div>
+            <div class="set">
+                     <img id="l" src="der.png" alt="not found">
+                    <h3>Sunset Cruise</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="cet">
+                        <p id="or">$200</p>
+                        <button>Book trip</button>
+                    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
