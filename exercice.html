@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #ded{
+            background:linear-gradient(to right , purple ,transparent);
+            padding: 10px;
+            border-radius: 10px;
+        }
+        #rest{
+            width:100%;
+        }
+        #key{
+            width:100%;
+        }
+        #g{
+            width: 75%;
+        }
+        button{
+            width:23%;
+            padding: 8px;
+            background: #aaa29c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+        .pourcentage {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        }
+        .kat{
+            display:flex;
+            flex-direction: row;
+            justify-content:left;
+            gap:20px;
+            
+        }
+        .kat a{
+            text-decoration: none;
+            color:black;
+        }
+        .kat a:hover{
+            color:plum;
+            background-color: beige;
+        }
+        .pass{
+            margin-bottom: 20px;
+        }
+        button:hover{
+           transform:translateY(3px) ;
+           box-shadow: rgb(126, 123, 123);
+           background-color: rgb(190, 157, 211);
+        }
+    </style>
+</head>
+<body>
+    <form action="exres.html" method="get" id="ded">
+        <h1>Customer Feedback</h1>
+        <div class="kat">
+            <a href="#" >Home</a>
+            <a href="#" >Hosting</a>
+            <a href="#" >Design</a>
+            <a href="#" >Security</a>
+        </div>
+        <div class="pass"></div>
+        <fieldset>
+            <legend>customer feedback</legend>
+            <div class="pass">
+                <label for="rest">1.Selectionnez un service:</label><br>
+                <select id="rest"  name="rest">
+                    <option>Web Design</option>
+                    <option>Hosting</option>
+                    <option>Security</option>
+                </select>
+            </div>
+            <div class="pass">
+                <label for="key">2.votre degre de satisfaction est :</label><br>
+                <input id="key" type="range" min="0" max="100" value="70">
+                <div class="pourcentage">
+                    <span>0%</span>
+                    <span>100%</span>
+                </div>
+            </div>
+            <div>
+                <label for="valu">3.Recommanderiez-vous notre service ?</label><br>
+                <input id="valu" type="radio" name="valu" checked>oui<input type="radio" name="valu">non
+                
+            </div>
+            <div>
+                <button id="g" type="submit">Envoyer</button>
+                <button type="reset" >reset</button>
+            </div>
+        </fieldset>
+    </from>
+</body>
+</html>
