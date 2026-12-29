@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #r{
+            width: 1000px;
+            height: 500px;
+            background-color: rgb(236, 223, 249);
+            padding: 15px;
+            margin-inline: auto;
+            border-radius: 17px;
+        }
+        ul{
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+        }
+        li{
+            color:rgb(13, 7, 19);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        main{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap:15px;
+        }
+        img{
+            width: 100%;
+            height: 200px;
+            border-radius: 15px; 
+        }
+        article {
+            flex: 1;
+            min-width: 0;
+        }
+        figure{
+            margin:0;
+        }
+        figcaption{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 18px;
+            font-style: italic;
+            text-align: center;
+        }
+        #v{
+            width: 75%;
+            padding: 8px;
+            margin-top: 10px;
+            background-color:bisque;
+            border-radius: 10px;
+        }
+        button{
+            background-color:bisque;
+            width: 23%;
+            padding: 8px;
+            color: rgb(58, 36, 59);
+            font-family: georgia;
+            border-radius: 10px;
+        }
+        button:hover{
+            background-color:rgb(105, 0, 105);
+            transition: 0.3s;
+            color: aliceblue;
+        }
+        #v:hover{
+            background-color:rgb(105, 0, 105);
+            transition: 0.3s;
+            color: aliceblue;
+        }
+        li:hover{
+            background-color:rgb(76, 27, 76);
+            transition: 0.3s;
+            color: rgb(236, 226, 194);
+        }
+    </style>
+</head>
+<body>
+    <div id="r">
+        <header>
+            <h1>Top Web Services</h1>
+            <ul>
+                <li>HOME</li>
+                <li>HOSTING</li>
+                <li>DESIGN</li>
+                <li>SECURITY</li>
+            </ul>
+        </header>
+        <main>
+            <article>
+                <figure>
+                    <img src="Capture d'écran 2026-12-29 221108.png" alt="not found">
+                    <figcaption>Web Hosting</figcaption>
+                </figure>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, itaque ab vitae dolorum a temporibus. Delectus distinctio et tenetur iste fugiat.</p>
+            </article>
+            <article>
+                <figure>
+                    <img src="pure.png" alt="not found">
+                    <figcaption>UI/UX Design</figcaption>
+                </figure>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, itaque ab vitae dolorum a temporibus. Delectus distinctio et tenetur iste fugiat.</p>
+            </article>
+            <article>
+                <figure>
+                    <img src="vcs.png" alt="not found">
+                    <figcaption>Web Security</figcaption>
+                </figure>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, itaque ab vitae dolorum a temporibus. Delectus distinctio et tenetur iste fugiat.</p>
+            </article>
+        </main>
+        <div>
+            <button id="v">Deiails</button>
+            <button>Feedback</button>
+        </div>
+    </div>
+</body>
+</html>
