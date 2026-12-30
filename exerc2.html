@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type =text/css>
+        .we{
+            background-color:rgb(240, 214, 240) ;
+            border:1px solid rgb(68, 8, 68);
+            width:480px ;
+            height: 375px;
+            margin-inline: auto;
+            border-radius: 15px;
+            padding: 15px;
+            position:relative;
+        }
+        #c{
+            width: 100%;
+            height: 18px;
+            background-color: rgb(85, 17, 88);
+            border-radius: 15px;
+            position:absolute;
+            top:0;
+            right: 0;
+            left: 0;
+        }
+        table{
+            width:100%;
+        }
+        td{
+            width: 50%; 
+            border-radius: 7px;
+        }
+        input{
+            padding:7px;
+            width: 220px;
+            margin-inline: auto;
+        }
+        button[type="submit"]{
+            padding:8px;
+            background-color: rgb(228, 162, 233);
+            border-radius:9px;
+            width:100px;
+            margin-right: 15px;
+            border:none;
+      } 
+        button[type="reset"]{   
+            padding:8px;
+            background-color: rgb(198, 188, 198);
+            border-radius:8px;
+            width:100px;
+            margin-right: 15px;
+            border:none;
+            margin-top: 10px;
+        }
+        #qe{
+            text-align: right;
+            color:rgb(126, 125, 125);
+            margin-top: auto;
+        }
+        #e{
+            width: 100%;
+            height: 18px;
+            background-color: rgb(85, 17, 88);
+            border-radius: 15px;
+            position:absolute;
+            bottom:0;
+            right: 0;
+            left: 0;
+        }
+        h1{
+            font-family: georgia;
+        }
+        button:hover{
+            background-color: bisque;
+            color:rgb(72, 3, 67);
+        }
+        #f{
+            color:rgb(159, 6, 6);
+        }
+        select{
+            padding:7px;
+            width: 240px;
+        }
+    </style>
+</head>
+<body>
+    <div class="we">
+        <div id="c"></div>
+        <form action="exercice1.html" method="get">
+            <header>
+                <h1>Inscription a une formation</h1>
+                <p>Renseignez vos information personnelles</p>
+            </header>
+                <table >
+                    <tr>
+                        <td>
+                            <label for="ver">Nom<span id="f">*</span></label><br>
+                            <input type="text" id="ver"  placeholder="Ex. Boukrim" required pattern="[A-Z][a-z]{1,30}">
+                        </td>
+                        <td>
+                            <label for="veg">Prenom<span id="f">*</span></label><br>
+                            <input type="text" id="veg"placeholder="Ex. Lina" required pattern="[A-Za-z]{2,25}" > 
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="vet">code stager<span id="f">*</span></label><br>
+                        <input type="text" id="vet"  placeholder="Ex. ST2027" required pattern="(ST)\d{4}">
+                        </td> 
+                        <td>
+                        <label for="ved">Telephone<span id="f">*</span></label><br>
+                        <input type="tel" id="ved"  placeholder="Ex. 0668696564" required pattern="(06|07)\d{8}">
+                    </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="ves">Adresse e-mail<span id="f">*</span></label><br>
+                            <input type="email" id="ves"  placeholder="Ex.lina@email.com" required >
+                        </td>
+                        <td>
+                            <label for="rest">Filiere<span id="f">*</span></label><br>
+                        <select id="rest"  name="rest">
+                            <option value="none"  selected disabled>choisir une filiére</option>
+                            <option value="dev-di">Developpement digital</option>
+                            <option value="Gest">Gestion</option>
+                        </select>
+                        </td>
+                    </tr>
+                     <tr><td>
+                        <button type="submit">S'inscrire</button>
+                        <button type="reset">Vider</button>
+                    </td>
+                    <td id="qe"> 
+                        *Champs obligatoire
+                    </td>
+                    </tr>
+                </table>
+        </form>
+        <div id="e"></div>
+    </div>
+</body>
+</html>
